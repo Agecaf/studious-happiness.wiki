@@ -1,0 +1,130 @@
+# By Speed
+
+A bullet's speed (and change of speed) greatly influences how a bullet behaves and how it can be used. Faster bullets require good reaction speed, slow bullets remain longer which can increase the density of bullets.
+
+Speeds tend to be relative to the player's own speed. Could they outrun a bullet? But it also has to do with the reaction speed of the player, and the rate at which bullets are shot. 
+
+## Fast
+
+They tend to make the player move and react to the bullets. Though they can also be used for area denial, or to fix a player in place if not shot directly at the player.
+
+Depending on how close the player is expected to be from the source, you might want to add a "staging" period to the bullets. That is make the bullet be slow for half a second, then either speed up or just speed jump to the desired fast speed. This can give more time to player to react, avoiding "cheap deaths". 
+
+That being said, if the player is expected to be far, there is no problem with having fast bullets from the get go. The time it takes to travel from source to player should be enough to react.
+
+
+## Moderate
+
+Bullets with moderate speed can be used as both fast and slow bullets, while decreasing / changing some of the difficulty involved with them being fast (requires reaction) or slow (causes bullets to remain longer).
+
+This is especially important for games with multiple difficulty settings; the speed of bullets is an important difficulty "slider" to tweak.
+
+Furthermore, if the main difficulty of the bullet does not come from its speed (e.g. it comes from its trajectory, randomness, etc), then having bullets at moderate speed makes the bullets fairer.
+
+## Slow
+
+Slow bullets remain on the stage for longer, so they are the perfect ones to accompany other bullet types. It is also very easy to make a large density of bullets with slow ones (since the distance between bullets generated at different times is smaller).
+
+Large density of slow bullets make the player want to move very little, or challenge the player to move through  a minefield if there's other bullets pressuring them to do so.
+
+Furthermore, since they stay longer, you can make patterns which start with slow bullets, then throw in a different set of bullets. That effectively makes so that there's two groups of bullets in-screen at the same time, but the players were introduced to the separately and can react to them.
+
+Frozen / Static bullets fall in this category.
+
+## Individual Variable Speed
+
+This does not refer to when bullets have a "staging" phase and then move fast. That still falls in the "fast" category. This usually refers to bullets that are fast then slow down, or go through various phases of speed.
+
+This effectively sections the screen into fast and slow patterns. It gives the player the choice of which bullet patterns they'd like to face. If one such patterns is much harder than the other, this effectively forces the player to move towards the easier one... which can then be used to set up for the next pattern.
+
+## Group Variable Speed
+
+This means having groups of bullets with different speed. This allows for waves of bullets to spread themselves as time goes by. The more extreme cases can have the benefits of fast bullets (fast reactions) and slow bullets (remain for the next patterns).
+
+# By Shape
+
+The shape of a bullet greatly affects how the players can and should deal with them. This includes size, but also distinguishes "lasers" from "projectiles".
+
+As a side note, bullets of different "type" which appear simultaneously should have a different sprite, to ease bullet identification.
+
+Bullets whose direction of movement changes should have a corresponding sprite that can be directed (i.e. not circles), to make them fairer.
+
+Bullets which go one after the other in line could have a more "rectangular" sprite and shape (e.g. knifes) to emphasize that.
+
+## Large
+
+## Medium
+
+## Small
+
+## Laser / Beam
+
+## Needle / Javelin
+
+# By Direction
+
+The key distinction here is... where does the bullet want to go? 
+
+## Everywhere
+
+## Towards Player
+
+## Towards Area
+
+## Towards Near Player
+
+# By Trajectory
+
+What path does the bullet follow? How does it move? The simpler trajectories are easier to predict and extrapolate, whereas more complex trajectories require some "reaction" from part of the player.
+
+## Linear
+
+## Physics Driven
+
+## Player Driven
+
+## Brownian Affected
+
+## Curved
+
+## Composite
+
+# By Generation
+
+Where and how the bullets are generated greatly affect "from where" the bullets are approaching the player (especially in the linear motion case). It also affects the regional density of bullets.
+
+## Single Point Source
+
+## Area Source
+
+## Path Source
+
+## Multiple Point Sources
+
+## Bullets that make Bullets
+
+# By Randomness
+
+The bullets' randomness or purity can greatly affect the difficulty and required strategy to face a pattern. For example, a pure dense wall is harder to cross than a randomized dense wall (since the latter will have holes). However, bullets coming from all directions, if those directions are random, that makes it harder.
+
+## Pure Patterns
+
+## Random Origin
+
+## Complex Origin
+
+## Random Trajectory
+
+# By Dimension
+
+Finally a discussion of a bullet pattern's dimension.
+
+## Dimension 0
+
+## Dimension 1
+
+## Dimension 2
+
+## Fractal Dimension
+
+I mean... you *could* make a bullet pattern with fractal dimension...

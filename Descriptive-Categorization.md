@@ -53,13 +53,31 @@ Bullets which go one after the other in line could have a more "rectangular" spr
 
 ## Large
 
+Large bullets are generally harder to dodge. They can require fast dodging, planning, fast reaction, or precision. They would function mostly as forcing the player to move, or dissuading the player from being where they are.
+
+Groups of large bullets should generally be small in number unless each group functions effectively as a "single larger bullet", such as a "worm".
+
 ## Medium
+
+Medium bullets should be used for bullets whose difficulty does not rely on the shape, such as bullets with curved trajectories, etc.
 
 ## Small
 
+Small bullets, much like slow bullets, are great for having them in large groups, or in conjunction with other bullet patterns.
+
+Here, randomness is key; having the patterns being pure greatly increases the difficulty of patterns, since they simply require great skill to traverse. However, adding randomness makes it so that "holes" appear in the pattern, which makes it so that the key of the pattern is finding these holes rather than actually going through them.
+
 ## Laser / Beam
 
+Lasers, Beams, Worms and so on are essentially used to make the player move out of the way. It is a great method to force the player to move, and one that requires the players to react fast to the direction the beam is coming from. This is especially true if they are targeted towards the player.
+
+If, however, the lasers are not aimed at the player, the pattern becomes one about "finding the safe spots".
+
 ## Needle / Javelin
+
+These are the bullets of significant length that still travel linearly. The important thing about them is that they remove some of the player's movement options for a short but significant amount of time; Since when the player is between two needles, they can only move in the direction of the needles.
+
+This effect is especially useful combined with other bullets, but needles can be used for their "find the safe spot" effect even if they're mostly on their own.
 
 # By Direction
 
@@ -67,11 +85,27 @@ The key distinction here is... where does the bullet want to go?
 
 ## Everywhere
 
+Bullet groups that go in all directions aim to not leave safe areas in the screen. They are in a way fit for most purposes.
+
+In general, however, they tend to not force the player to move much, since the place where they are tends to be equally dangerous to all other areas.
+
+This depends, though, on the sources of generation, and changes in speed the bullets might have: It might be that "far from the source" is safer, which then encourages players to move or stay away from the source.
+
 ## Towards Player
+
+Bullets towards the player incite the player to move, in a direction perpendicular from the bullet's direction. This is probably the best way to keep the player moving.
 
 ## Towards Area
 
+If an area is more dangerous than another, players will usually tend to move towards the safer area. Thus, the dangerous area is "denied" from the player. This is used for setting up for future patterns, in a restricted, previously safe, area.
+
+Essentially this reduces the playing field of the player.
+
 ## Towards Near Player
+
+Shots aimed near the player give players two choices; Either stay where they are and let the bullets pass by, or move fast enough to get past the bullets. The "correct" answer to this choice will depend on other bullet groups present in the screen.
+
+These thus can be used as a strategic test to the player, but can also be used as bullets to make the player stay where they are, pinning them down.
 
 # By Trajectory
 
